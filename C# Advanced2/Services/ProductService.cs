@@ -16,5 +16,14 @@ namespace C__Advanced2.Services
         {
             return products.Where(filter).ToList();
         }
+
+        // Q3.1: Print Report (Action)
+        // Action<Product>
+        // Used because we perform an operation (printing) without returning a value
+        public static void PrintReport(List<Product> products, Action<Product> action)
+        {
+            foreach (var product in products)
+                action(product);
+        }
     }
 }
