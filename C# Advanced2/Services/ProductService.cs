@@ -33,5 +33,15 @@ namespace C__Advanced2.Services
         {
             return products.Select(transformer).ToList();
         }
+
+        // Q3.3: Filter (Predicate)
+        // Predicate<Product>
+        // Used for filtering with a condition that returns true/false
+        public static List<Product> FilterProducts(List<Product> products, Predicate<Product> predicate)
+        {
+            return products.Where(p => predicate(p)).ToList();
+        }
+
+
     }
 }

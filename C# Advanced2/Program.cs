@@ -74,6 +74,21 @@ namespace C__Advanced2
 
             #endregion
 
+            #region Q3.3 - Filter Products
+            /*
+             * task 3.3: filter products using Predicate delegate
+            Using Predicate<Product>
+            Because it is designed for filtering (returns true/false)
+            */
+            //code part
+
+            //Console.WriteLine("\n--- Low-Stock Alert ---");
+            //var lowStock = ProductService.FilterProducts(catalog,
+            //    p => p.Stock < 20);
+            //lowStock.ForEach(p =>
+            //    Console.WriteLine($"[LOW STOCK] {p.Name}: only {p.Stock} left!")
+            //);
+            #endregion
 
 
             #endregion
