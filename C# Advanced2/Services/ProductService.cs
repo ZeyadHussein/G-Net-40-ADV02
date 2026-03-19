@@ -25,5 +25,13 @@ namespace C__Advanced2.Services
             foreach (var product in products)
                 action(product);
         }
+
+        // Q3.2: Transform (Func)
+        // Func<Product, T>
+        // Used because we transform a Product into another type and return a value
+        public static List<T> TransformProducts<T>(List<Product> products, Func<Product, T> transformer)
+        {
+            return products.Select(transformer).ToList();
+        }
     }
 }

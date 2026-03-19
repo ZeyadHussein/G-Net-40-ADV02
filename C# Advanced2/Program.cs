@@ -42,16 +42,39 @@ namespace C__Advanced2
             Because we perform an operation (printing) without returning a value
             */
 
-            Console.WriteLine("\n--- Short Report ---");
-            ProductService.PrintReport(catalog,
-                p => Console.WriteLine($"{p.Name} - ${p.Price}")
-            );
+            //Console.WriteLine("\n--- Short Report ---");
+            //ProductService.PrintReport(catalog,
+            //    p => Console.WriteLine($"{p.Name} - ${p.Price}")
+            //);
 
-            Console.WriteLine("\n--- Detailed Report ---");
-            ProductService.PrintReport(catalog,
-                p => Console.WriteLine($"[{p.Category}] {p.Name} | Price: ${p.Price} | Stock: {p.Stock}")
-            );
+            //Console.WriteLine("\n--- Detailed Report ---");
+            //ProductService.PrintReport(catalog,
+            //    p => Console.WriteLine($"[{p.Category}] {p.Name} | Price: ${p.Price} | Stock: {p.Stock}")
+            //);
             #endregion
+
+            #region Q3.2 - Transform Products
+            /*
+             *  task 3.2: transform products into different formats using Func delegate
+            Using Func<Product, T>
+            Because we transform Product into another type (string) and return a value
+            */
+            //code part
+
+            //Console.WriteLine("\n--- Summary List ---");
+            //var summary = ProductService.TransformProducts(catalog,
+            //    p => $"{p.Name} (${p.Price})");
+            //summary.ForEach(Console.WriteLine);
+
+            //Console.WriteLine("\n--- Price Labels ---");
+            //var labels = ProductService.TransformProducts(catalog,
+            //    p => $"{p.Name}: {(p.Price > 100 ? "Expensive!" : "Affordable")}");
+            //labels.ForEach(Console.WriteLine);
+
+
+            #endregion
+
+
 
             #endregion
         }
